@@ -1,5 +1,8 @@
 # Candid
 
+> **Archived fork, 22 Dec 2026.** This fork is no longer maintained and nothing of ours uses it.
+> Use the upstream [dfinity/candid](https://github.com/dfinity/candid).
+
 ![](https://github.com/dfinity/candid/workflows/Rust/badge.svg)
 
 
